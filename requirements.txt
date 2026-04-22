@@ -1,0 +1,8 @@
+# Extra packages required to run all the examples.
+# Your existing requirements-freeze3.txt already covers the heavy deps
+# (numpy, pandas, scikit-learn, matplotlib, etc.) — this file only lists
+# what is NOT already present there.
+
+spacy>=3.7.0,<4.0.0
+# The following models are installed via `python -m spacy download`,
+# not via pip, so they do not appear here.

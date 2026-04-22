@@ -1,0 +1,26 @@
+{"label": "ORG", "pattern": "Anthropic"}
+{"label": "ORG", "pattern": "OpenAI"}
+{"label": "ORG", "pattern": "Google DeepMind"}
+{"label": "ORG", "pattern": "Hugging Face"}
+{"label": "ORG", "pattern": "TSMC"}
+{"label": "ORG", "pattern": "Koç Üniversitesi"}
+{"label": "ORG", "pattern": "Boğaziçi Üniversitesi"}
+{"label": "ORG", "pattern": "Türkiye Halk Sağlığı Kurumu"}
+{"label": "LANG", "pattern": "Python"}
+{"label": "LANG", "pattern": "Rust"}
+{"label": "LANG", "pattern": "Turkish"}
+{"label": "LANG", "pattern": "Türkçe"}
+{"label": "LANG", "pattern": "English"}
+{"label": "LANG", "pattern": "JavaScript"}
+{"label": "TOOL", "pattern": "PyCharm"}
+{"label": "TOOL", "pattern": "iTerm2"}
+{"label": "TOOL", "pattern": "Claude Code"}
+{"label": "TOOL", "pattern": "Stanza"}
+{"label": "TOOL", "pattern": "spaCy"}
+{"label": "TOOL", "pattern": "NLTK"}
+{"label": "TOOL", "pattern": "scikit-learn"}
+{"label": "MODEL", "pattern": [{"LOWER": "claude"}, {"LOWER": {"IN": ["opus", "sonnet", "haiku"]}, "OP": "?"}, {"TEXT": {"REGEX": "^\\d+(\\.\\d+)?$"}}]}
+{"label": "MODEL", "pattern": [{"LOWER": {"IN": ["gpt", "bert"]}}, {"TEXT": {"REGEX": "^-?\\d+(\\.\\d+)?$"}}]}
+{"label": "VERSION", "pattern": [{"TEXT": {"REGEX": "^v\\d+(\\.\\d+){1,2}$"}}]}
+{"label": "MONEY", "pattern": [{"ORTH": "$"}, {"TEXT": {"REGEX": "^\\d{1,3}(,\\d{3})*(\\.\\d+)?$"}}]}
+{"label": "MONEY", "pattern": [{"TEXT": {"REGEX": "^\\d{1,3}(,\\d{3})*(\\.\\d+)?$"}}, {"LOWER": {"IN": ["tl", "lira", "euro", "eur"]}}]}
