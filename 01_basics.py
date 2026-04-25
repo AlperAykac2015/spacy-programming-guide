@@ -62,7 +62,8 @@ def main() -> None:
     for ent in doc.ents:
         assert isinstance(ent, Span)
         print(f"  {ent.text:<20} label={ent.label_:<6} "
-              f"span=[{ent.start},{ent.end})  chars=[{ent.start_char},{ent.end_char})")
+              f"span=[{ent.start},{ent.end})  chars=[{ent.start_char},{ent.end_char})"
+              f" --> {ent.text}")
     print()
 
     # --- Noun chunks --------------------------------------------------------
